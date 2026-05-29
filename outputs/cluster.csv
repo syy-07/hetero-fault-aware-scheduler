@@ -1,0 +1,9 @@
+node_id,node_type,speed,memory_gb,base_failure_rate,energy_rate
+0,gpu-lite,1.508,23,0.0494,2.224
+1,cpu-large,1.33,28,0.0163,2.209
+2,memory,1.083,61,0.0087,2.034
+3,gpu-lite,1.74,27,0.0695,3.215
+4,cpu-small,0.949,19,0.095,1.574
+5,memory,1.447,67,0.0748,1.989
+6,memory,1.194,62,0.0395,2.19
+7,memory,0.888,67,0.012,1.589

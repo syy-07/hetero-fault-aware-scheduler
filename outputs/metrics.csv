@@ -1,0 +1,3 @@
+scheduler,tasks_scheduled,makespan,mean_job_completion_time,deadline_miss_rate,mean_lateness,expected_retry_cost,mean_task_failure_probability,cluster_utilization,load_balance_fairness,estimated_energy
+heft_baseline,799,931.3197,466.2074,0.8889,315.443,143.2498,0.016748,0.7855,0.9888,12406.0039
+fault_aware_attention,799,932.7411,461.1429,0.8889,310.3898,133.8827,0.016288,0.7853,0.9901,12411.2198
